@@ -1,0 +1,60 @@
+Tiny mod that increases the four starting money options available when starting a new game.
+
+You can also press [b]M[/b] after starting a game or loading a save to add ¥1.000.000 to your current balance.
+
+[b]Warning:[/b] Avoid the ¥1 trillion and ¥10 trillion options if you're planning to use the 'True Businessman' trait. There aren't enough stocks available at the start of the game for these amounts, which will cause the game to crash.
+
+[table]
+[tr]
+[th]Old[/th]
+[th]New[/th]
+[/tr]
+[tr]
+[td]¥250.000[/td]
+[td]¥1.000.000[/td]
+[/tr]
+[tr]
+[td]¥500.000[/td]
+[td]¥1.000.000.000[/td]
+[/tr]
+[tr]
+[td]¥750.000[/td]
+[td]¥1.000.000.000.000[/td]
+[/tr]
+[tr]
+[td]¥1.000.000[/td]
+[td]¥10.000.000.000.000[/td]
+[/tr]
+[/table]
+
+[h3]Customization[/h3]
+
+You can change both the starting values and the amount added when pressing [b]M[/b].
+
+Open [b]money.meow[/b] with a text editor like Notepad++. The default location is:
+[code]C:\Program Files (x86)\Steam\SteamApps\Workshop\Content\1539140\3790506341\[/code]
+
+Find the following lines:
+
+[code]
+inst.start_money = [
+    1000000,
+    1000000000,
+    1000000000000,
+    10000000000000
+]
+[/code]
+
+Replace the four values with the amounts you want and put them in order from low to high. Keep exactly four values and make sure they end with a comma except for the last one. Otherwise you'll get syntax errors.
+
+To change the amount added when pressing [b]M[/b], find [code]global.money += 1000000[/code] and replace [b]1000000[/b] with the amount you want.
+
+After you're done, save the file & restart the game for the changes to take effect.
+
+[b]Note:[/b] Mod updates will overwrite manual changes.
+
+[h3]Compatibility[/h3]
+
+Tested with version 0.10.2.x. Changing the starting money only works with new saves. Doesn't disable achievements. The mod can be safely removed without breaking saves.
+
+Also check out my other mods [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3790505363]Buyout & Merger Cooldown[/url] & [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3790507366]Real Company Names[/url].
