@@ -55,6 +55,6 @@ After you're done, save the file & restart the game for the changes to take effe
 
 [h3]Compatibility[/h3]
 
-Tested with version 0.10.2.x. Changing the starting money only works with new saves. Doesn't disable achievements. The mod can be safely removed without breaking saves.
+Tested with version 0.11.x. Changing the starting money only works with new saves. Doesn't disable achievements. The mod can be safely removed without breaking saves.
 
 Also check out my other mods [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3790505363]Buyout & Merger Cooldown[/url] & [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3790507366]Real Company Names[/url].
