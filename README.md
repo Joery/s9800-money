@@ -1,4 +1,8 @@
-# s9800-money
+![More Starting Money](.github/logo.png)
+
+# More Starting Money
+*A mod for STONKS-9800: Stock Market Simulator*
+
 STONKS-9800 mod that increases the amount of money available when starting a new game.
 
 ## Installation
